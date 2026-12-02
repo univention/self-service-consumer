@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.21.10](https://git.knut.univention.de/univention/dev/nubus-for-k8s/self-service-consumer/compare/v0.21.9...v0.21.10) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** Update nubus-common Docker tag to v0.30.1 ([5c6394c](https://git.knut.univention.de/univention/dev/nubus-for-k8s/self-service-consumer/commit/5c6394cbd8bab8e65749f130d3126a45dfb9e33a)), closes [#0](https://git.knut.univention.de/univention/dev/nubus-for-k8s/self-service-consumer/issues/0)
+
 ## [0.21.9](https://git.knut.univention.de/univention/dev/nubus-for-k8s/self-service-consumer/compare/v0.21.8...v0.21.9) (2026-11-20)
 
 
