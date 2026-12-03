@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.21.11](https://git.knut.univention.de/univention/dev/nubus-for-k8s/self-service-consumer/compare/v0.21.10...v0.21.11) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** Update Base Image ([c26aa40](https://git.knut.univention.de/univention/dev/nubus-for-k8s/self-service-consumer/commit/c26aa4051912948dce8cd867bf70731b62669204)), closes [#0](https://git.knut.univention.de/univention/dev/nubus-for-k8s/self-service-consumer/issues/0)
+
 ## [0.21.10](https://git.knut.univention.de/univention/dev/nubus-for-k8s/self-service-consumer/compare/v0.21.9...v0.21.10) (2026-12-02)
 
 
